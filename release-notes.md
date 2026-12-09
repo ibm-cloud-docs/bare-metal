@@ -26,7 +26,7 @@ Use the release notes to learn the latest updates to {{site.data.keyword.baremet
 ### 09 December 2026
 {: #bare-metal-dec0926}
 
-MSSQL Server 2025 support AMD support
+MSSQL Server 2025 for AMD-based servers
 
 :   {{site.data.keyword.baremetal_long}} now supports MSSQL Server 2025 for AMD-based servers. For more information about MSSQL Server 2025, see [Microsoft SQL Server 2025](https://www.microsoft.com/en/sql-server){: external}.
 
