@@ -2,7 +2,7 @@
 
 copyright:
   years: 2019, 2026
-lastupdated: "2026-11-02"
+lastupdated: "2026-12-09"
 
 keywords: bare metal release notes
 
@@ -19,6 +19,16 @@ content-type: release-note
 
 Use the release notes to learn the latest updates to {{site.data.keyword.baremetal_long}} for the Classic infrastructure that are grouped by date.
 {: shortdesc}
+
+## December 2026
+{: #bare-metal-dec2026}
+
+### 09 December 2026
+{: #bare-metal-dec0926}
+
+MSSQL Server 2025 support AMD support
+
+:   {{site.data.keyword.baremetal_long}} now supports MSSQL Server 2025 for AMD-based servers. For more information about MSSQL Server 2025, see [Microsoft SQL Server 2025](https://www.microsoft.com/en/sql-server){: external}.
 
 ## November 2026
 {: #bare-metal-nov2026}
